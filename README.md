@@ -1,2 +1,11 @@
-# office-toolkit-trader-downloads
-Public, credential-free downloads for Office Toolkit Trader. Source code remains in a separate private repository.
+# 사무공구함 개인 트레이더 다운로드
+
+[최신 Windows 배포판](https://github.com/kimcharming91-lab/office-toolkit-trader-downloads/releases/latest)에서 `OfficeToolkitTrader-Windows.zip`을 받으세요. 이 저장소에는 공개 배포용 실행 파일만 올라오며, API 키와 비공개 소스는 포함되지 않습니다.
+
+첫 공개 릴리스를 한 번 설치한 뒤에는 프로그램이 시작할 때와 실행 중 1시간마다 새 릴리스를 확인합니다. ZIP의 SHA-256이 GitHub 릴리스에 기록된 값과 일치해야 설치합니다. 거래 시간에는 새 버전으로 재시작하지 않고 한국 시간 16:31 이후에 적용합니다. 단, 프로그램을 종료했다면 다음 실행 때 반영합니다. 기존에 받은 구형 포터블에 자동 업데이트 기능이 없다면 첫 릴리스만 다시 받아야 합니다.
+
+실제 주문은 기본 OFF입니다. 개인 화면에서 명시적으로 ON으로 바꾸기 전에는 실계좌 주문이 전송되지 않습니다.
+
+## Windows 실행 경고
+
+현재 실행 파일은 신뢰된 발행자 인증서로 코드 서명되지 않았습니다. GitHub에서 받거나 ZIP의 해시를 확인해도 Windows SmartScreen과 보안 제품의 발행자 신뢰 경고가 자동으로 사라지지는 않습니다. 경고를 없앤다고 Windows 보호 기능을 끄거나 보안 예외를 추가하지 마세요. 신뢰된 코드 서명 또는 Microsoft Store 배포가 필요하며, 새 서명 파일도 평판이 쌓이기 전에는 SmartScreen 경고가 표시될 수 있습니다.
