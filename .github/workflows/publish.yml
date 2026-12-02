@@ -1,0 +1,18 @@
+name: Publish Windows download
+on:
+  push:
+    tags: ['v*']
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish only the credential-free binary
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          test -f OfficeToolkitTrader-Windows-portable.zip
+          gh release create "$RELEASE_TAG" OfficeToolkitTrader-Windows-portable.zip --verify-tag --title "사무공구함 개인 트레이더 $RELEASE_TAG" --notes "Windows 프로그램입니다. API 키는 포함되어 있지 않습니다. 실제 주문은 기본 OFF이며, 사용자가 개인 화면에서 켜야 합니다."
